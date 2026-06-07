@@ -1,0 +1,15 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " # ",
+                    " # ",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:cobbled_deepslate"
+            },
+    "result":  {
+                   "count":  1,
+                   "id":  "graveyard:pedestal"
+               }
+}

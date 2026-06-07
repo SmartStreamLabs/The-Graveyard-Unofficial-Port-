@@ -1,0 +1,3 @@
+/locate structure graveyard:altar
+/locate structure graveyard:crypt
+/tp @s -768 ~ 0

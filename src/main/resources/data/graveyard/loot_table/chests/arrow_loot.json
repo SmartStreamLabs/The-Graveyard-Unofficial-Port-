@@ -1,0 +1,314 @@
+{
+    "type":  "minecraft:chest",
+    "pools":  [
+                  {
+                      "rolls":  1.0,
+                      "bonus_rolls":  1.0,
+                      "entries":  [
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  5.0,
+                                                                              "max":  15.0
+                                                                          },
+                                                                "add":  false
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  5.0,
+                                                                              "max":  15.0
+                                                                          },
+                                                                "add":  false
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:spectral_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:swiftness"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:slowness"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:strength"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:healing"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:harming"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:leaping"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:regeneration"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:fire_resistance"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:water_breathing"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:invisibility"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:night_vision"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:weakness"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      },
+                                      {
+                                          "type":  "minecraft:item",
+                                          "functions":  [
+                                                            {
+                                                                "function":  "minecraft:set_count",
+                                                                "count":  {
+                                                                              "type":  "minecraft:uniform",
+                                                                              "min":  3.0,
+                                                                              "max":  7.0
+                                                                          },
+                                                                "add":  false
+                                                            },
+                                                            {
+                                                                "function":  "minecraft:set_components",
+                                                                "components":  {
+                                                                                   "minecraft:potion_contents":  "minecraft:poison"
+                                                                               }
+                                                            }
+                                                        ],
+                                          "name":  "minecraft:tipped_arrow"
+                                      }
+                                  ]
+                  }
+              ]
+}

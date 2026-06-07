@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " # ",
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:polished_basalt"
+            },
+    "result":  "graveyard:gravestone"
+}

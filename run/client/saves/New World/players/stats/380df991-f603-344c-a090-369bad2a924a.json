@@ -1,0 +1,67 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "graveyard:corrupted_pillager_spawn_egg": 1,
+      "graveyard:vase_block": 6,
+      "graveyard:skeleton_creeper_spawn_egg": 1,
+      "graveyard:nightmare_spawn_egg": 1,
+      "graveyard:corrupted_vindicator_spawn_egg": 1,
+      "graveyard:wraith_spawn_egg": 1,
+      "graveyard:dark_oak_coffin": 1,
+      "graveyard:wither_skull_on_pike": 1,
+      "graveyard:ghoul_spawn_egg": 1,
+      "graveyard:acolyte_spawn_egg": 1,
+      "graveyard:nameless_hanged_spawn_egg": 1,
+      "graveyard:pedestal": 4,
+      "graveyard:revenant_spawn_egg": 1,
+      "graveyard:small_purple_urn": 1,
+      "graveyard:sarcophagus": 1,
+      "graveyard:lich_spawn_egg": 1,
+      "graveyard:blackstone_gravestone": 1,
+      "graveyard:candle_holder": 1,
+      "graveyard:reaper_spawn_egg": 1,
+      "graveyard:gravestone": 1,
+      "graveyard:ossuary": 1
+    },
+    "minecraft:custom": {
+      "minecraft:open_barrel": 1,
+      "minecraft:time_since_rest": 3198,
+      "minecraft:walk_one_cm": 367,
+      "minecraft:total_world_time": 1641,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 3177,
+      "minecraft:sneak_time": 4,
+      "minecraft:play_time": 1599,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 1599,
+      "minecraft:drop": 22
+    },
+    "minecraft:picked_up": {
+      "graveyard:dark_oak_coffin": 1
+    },
+    "minecraft:dropped": {
+      "graveyard:small_purple_urn": 1,
+      "graveyard:nightmare_spawn_egg": 1,
+      "graveyard:vase_block": 1,
+      "graveyard:nameless_hanged_spawn_egg": 1,
+      "graveyard:candle_holder": 1,
+      "graveyard:dark_oak_coffin": 2,
+      "graveyard:ossuary": 1,
+      "graveyard:wraith_spawn_egg": 1,
+      "graveyard:skeleton_creeper_spawn_egg": 1,
+      "graveyard:corrupted_vindicator_spawn_egg": 1,
+      "graveyard:wither_skull_on_pike": 1,
+      "graveyard:ghoul_spawn_egg": 1,
+      "graveyard:sarcophagus": 1,
+      "graveyard:acolyte_spawn_egg": 1,
+      "graveyard:reaper_spawn_egg": 1,
+      "graveyard:gravestone": 1,
+      "graveyard:pedestal": 1,
+      "graveyard:lich_spawn_egg": 1,
+      "graveyard:blackstone_gravestone": 1,
+      "graveyard:corrupted_pillager_spawn_egg": 1,
+      "graveyard:revenant_spawn_egg": 1
+    }
+  },
+  "DataVersion": 4786
+}

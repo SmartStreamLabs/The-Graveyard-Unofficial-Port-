@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "com.finallion.graveyard.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CreeperEntityMixin",
+    "LakeFeatureMixin",
+    "ServerPlayNetworkHandlerMixin",
+    "TreeFeatureMixin",
+    "VillagerMixin",
+    "WanderingTraderMixin",
+    "WorldGenRegionAccessor"
+  ],
+  "client": [
+    "ClientPlayNetworkHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8"
+}

@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " # ",
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:cracked_polished_blackstone_bricks"
+            },
+    "result":  "graveyard:cracked_blackstone_gravestone"
+}

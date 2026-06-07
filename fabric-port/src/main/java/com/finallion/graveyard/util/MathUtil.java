@@ -1,0 +1,69 @@
+package com.finallion.graveyard.util;
+
+import net.minecraft.core.particles.ParticleOptions;
+import net.minecraft.util.Mth;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.Level;
+
+public final class MathUtil {
+    public static <T extends ParticleOptions> void createParticleDisk(Level world, double x, double y, double z, double velocityX, double velocityY, double velocityZ, float radius, T type, RandomSource random) {
+        int surfaceArea = Mth.ceil(Math.PI * radius * radius);
+        for (int j = 0; j < surfaceArea; ++j) {
+            float h = random.nextFloat() * 6.2831855F;
+            float valueRange = Mth.sqrt(random.nextFloat()) * radius;
+            double xCoord = x + (double) (Mth.cos(h) * valueRange);
+            double zCoord = z + (double) (Mth.sin(h) * valueRange);
+            world.addParticle(type, xCoord, y, zCoord, velocityX, velocityY, velocityZ);
+        }
+    }
+
+    public static <T extends ParticleOptions> void createParticleCircle(Level world, double x, double y, double z, double velocityX, double velocityY, double velocityZ, float radius, T type, RandomSource random, float thickness) {
+        int surfaceArea = Mth.ceil(Math.PI * radius * radius);
+        for (int i = 0; i < surfaceArea; ++i) {
+            float h = random.nextFloat() * 6.2831855F;
+            double circleThickness = radius - thickness + thickness * random.nextDouble();
+            double xCoord = x + Mth.sin(h) * circleThickness;
+            double zCoord = z + Mth.cos(h) * circleThickness;
+            world.addParticle(type, xCoord, y + 0.5D, zCoord, velocityX, velocityY, velocityZ);
+        }
+    }
+
+    public static <T extends ParticleOptions> void createParticleSpiral(Level world, double x, double y, double z, double velocityX, double velocityY, double velocityZ, int length, T type, RandomSource random) {
+        double yCoord = y + 1.1D;
+        for (int i = 0; i < length; i++) {
+            float densityFactor = (float) i / 25.0F;
+            double xCoord = x + Mth.sin(densityFactor);
+            yCoord += 0.025D;
+            double zCoord = z + Mth.cos(densityFactor);
+            if (random.nextInt(10) == 0) {
+                world.addParticle(type, xCoord, yCoord, zCoord, velocityX, velocityY, velocityZ);
+            }
+        }
+    }
+
+    public static <T extends ParticleOptions> void createParticleFlare(Level world, double x, double y, double z, int length, T type, T type2, RandomSource random, boolean inverted) {
+        double yCoord = y + 1.1D;
+        double yDeviation = !inverted ? random.nextDouble() / 8.0D + 0.01D : -random.nextDouble() / 8.0D - 0.01D;
+        double xDeviation = -1.0D + 2.0D * random.nextDouble();
+        double zDeviation = -1.0D + 2.0D * random.nextDouble();
+        double curvatureFactor = random.nextInt(5) + 1;
+
+        for (int j = 1; j < length; ++j) {
+            float densityFactor = (float) j / 25.0F;
+            double xDeviationVector = densityFactor * xDeviation;
+            double zDeviationVector = densityFactor * zDeviation;
+            double curvature = Mth.cos(densityFactor);
+            for (int k = 0; k < curvatureFactor; k++) {
+                curvature *= curvature;
+            }
+
+            double xCoord = x + curvature + xDeviationVector;
+            yCoord += yDeviation;
+            double zCoord = z + Mth.cos(densityFactor) + zDeviationVector;
+            world.addParticle(random.nextBoolean() ? type : type2, xCoord, yCoord, zCoord, 0.0D, 0.0D, 0.0D);
+        }
+    }
+
+    private MathUtil() {
+    }
+}

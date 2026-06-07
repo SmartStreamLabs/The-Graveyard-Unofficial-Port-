@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#c:is_tree/coniferous",
+    "#c:is_dense_vegetation/overworld",
+    "#c:is_swamp"
+  ]
+}

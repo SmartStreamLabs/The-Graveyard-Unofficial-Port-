@@ -1,0 +1,13 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "#Z#",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:jungle_planks",
+                "Z":  "graveyard:dark_iron_ingot"
+            },
+    "result":  "graveyard:jungle_coffin"
+}

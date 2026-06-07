@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "Fabric port of The Graveyard.",
+  "license": "${mod_license}",
+  "icon": "assets/graveyard/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.finallion.graveyard.fabric.TheGraveyardFabric"
+    ],
+    "client": [
+      "com.finallion.graveyard.fabric.client.TheGraveyardFabricClient"
+    ]
+  },
+  "mixins": [
+    "graveyard.fabric.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${fabric_loader_version}",
+    "fabric-api": ">=${fabric_api_version}",
+    "geckolib": ">=${geckolib_version}",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21"
+  }
+}

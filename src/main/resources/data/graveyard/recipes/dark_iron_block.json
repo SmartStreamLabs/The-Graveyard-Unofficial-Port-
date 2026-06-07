@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "graveyard:dark_iron_ingot"
+            },
+    "result":  "graveyard:dark_iron_block"
+}

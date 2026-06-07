@@ -1,0 +1,14 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "# #",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:white_glazed_terracotta"
+            },
+    "result":  {
+                   "id":  "graveyard:white_urn"
+               }
+}

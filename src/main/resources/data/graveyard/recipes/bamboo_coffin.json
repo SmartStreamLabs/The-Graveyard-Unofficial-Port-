@@ -1,0 +1,13 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "#Z#",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:bamboo_planks",
+                "Z":  "graveyard:dark_iron_ingot"
+            },
+    "result":  "graveyard:bamboo_coffin"
+}

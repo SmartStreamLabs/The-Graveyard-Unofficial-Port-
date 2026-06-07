@@ -1,0 +1,13 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "#Z#",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:dark_oak_planks",
+                "Z":  "graveyard:dark_iron_ingot"
+            },
+    "result":  "graveyard:dark_oak_coffin"
+}

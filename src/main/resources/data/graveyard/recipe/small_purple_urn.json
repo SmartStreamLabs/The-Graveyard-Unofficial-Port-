@@ -1,0 +1,14 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "# #",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:purple_terracotta"
+            },
+    "result":  {
+                   "id":  "graveyard:small_purple_urn"
+               }
+}

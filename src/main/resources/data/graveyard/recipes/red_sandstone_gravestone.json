@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " # ",
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:red_sandstone"
+            },
+    "result":  "graveyard:red_sandstone_gravestone"
+}

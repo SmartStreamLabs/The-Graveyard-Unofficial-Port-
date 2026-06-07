@@ -1,0 +1,13 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "#Z#",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:cobbled_deepslate",
+                "Z":  "graveyard:dark_iron_ingot"
+            },
+    "result":  "graveyard:sarcophagus"
+}

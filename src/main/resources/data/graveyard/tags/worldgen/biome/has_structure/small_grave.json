@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:forest",
+    "#c:is_plains",
+    "#c:is_tree/coniferous",
+    "#c:is_dense_vegetation/overworld",
+    {"id": "terralith:blooming_plateau", "required": false},
+    {"id": "terralith:blooming_valley", "required": false}
+  ]
+}

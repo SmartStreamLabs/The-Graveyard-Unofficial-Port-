@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " # ",
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:gilded_blackstone"
+            },
+    "result":  "graveyard:gilded_blackstone_gravestone"
+}

@@ -1,0 +1,8 @@
+{
+  "multipart": [
+    { "when": { "part": "head", "facing": "north" }, "apply": { "model": "graveyard:item/acacia_coffin_base" } },
+    { "when": { "part": "head", "facing": "east" }, "apply": { "model": "graveyard:item/acacia_coffin_base", "y": 90 } },
+    { "when": { "part": "head", "facing": "south" }, "apply": { "model": "graveyard:item/acacia_coffin_base", "y": 180 } },
+    { "when": { "part": "head", "facing": "west" }, "apply": { "model": "graveyard:item/acacia_coffin_base", "y": 270 } }
+  ]
+}

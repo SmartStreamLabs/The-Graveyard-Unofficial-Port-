@@ -1,0 +1,14 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " # ",
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:quartz_bricks"
+            },
+    "result":  {
+                   "id":  "graveyard:quartz_bricks_gravestone"
+               }
+}

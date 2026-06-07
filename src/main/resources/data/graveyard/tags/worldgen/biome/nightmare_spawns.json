@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#c:is_plains",
+    "#c:is_snowy",
+    "#c:is_sandy",
+    "#c:is_wasteland",
+    "#c:is_dry/overworld",
+    "#c:is_swamp"
+  ]
+}

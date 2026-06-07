@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:forest",
+    "#c:is_dense_vegetation/overworld",
+    "#c:is_tree/coniferous",
+    "#c:is_swamp"
+  ]
+}

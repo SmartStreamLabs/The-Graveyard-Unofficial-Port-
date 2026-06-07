@@ -1,0 +1,45 @@
+{
+  "graveyard:graveyard/craft_coffin": {
+    "criteria": {
+      "coffin": "2026-06-07 22:25:46 +0200"
+    },
+    "done": true
+  },
+  "graveyard:graveyard/lower_bone_staff": {
+    "criteria": {
+      "lower_bone_staff": "2026-06-07 22:25:24 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-06-07 22:25:09 +0200"
+    },
+    "done": true
+  },
+  "graveyard:graveyard/upper_bone_staff": {
+    "criteria": {
+      "upper_bone_staff": "2026-06-07 22:25:23 +0200"
+    },
+    "done": true
+  },
+  "graveyard:graveyard/middle_bone_staff": {
+    "criteria": {
+      "middle_bone_staff": "2026-06-07 22:25:24 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:plains": "2026-06-07 22:25:10 +0200"
+    },
+    "done": false
+  },
+  "graveyard:graveyard/white_bone_staff": {
+    "criteria": {
+      "white_bone_staff": "2026-06-07 22:25:59 +0200"
+    },
+    "done": true
+  },
+  "DataVersion": 3955
+}

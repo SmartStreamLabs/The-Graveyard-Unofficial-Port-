@@ -1,0 +1,63 @@
+package com.finallion.graveyard.mixin;
+
+import com.finallion.graveyard.blockentities.GravestoneBlockEntity;
+import com.finallion.graveyard.client.gui.GravestoneScreen;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.client.multiplayer.ClientPacketListener;
+import net.minecraft.core.BlockPos;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.protocol.PacketUtils;
+import net.minecraft.network.protocol.game.ClientGamePacketListener;
+import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
+import net.minecraft.network.protocol.game.ClientboundOpenSignEditorPacket;
+import net.minecraft.util.ProblemReporter;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.storage.TagValueInput;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
+@Mixin(ClientPacketListener.class)
+public class ClientPlayNetworkHandlerMixin {
+
+    @Shadow
+    private ClientLevel level;
+
+    @Inject(method = "handleOpenSignEditor", at = @At(value = "HEAD"), cancellable = true)
+    public void handleOpenSignEditor(ClientboundOpenSignEditorPacket packet, CallbackInfo info) {
+        Minecraft minecraft = Minecraft.getInstance();
+        PacketUtils.ensureRunningOnSameThread(packet, (ClientGamePacketListener) this, minecraft.packetProcessor());
+        BlockPos blockpos = packet.getPos();
+        BlockEntity blockentity = this.level.getBlockEntity(blockpos);
+        if (blockentity instanceof GravestoneBlockEntity) {
+            BlockState blockstate = this.level.getBlockState(blockpos);
+            GravestoneBlockEntity signblockentity1 = new GravestoneBlockEntity(blockpos, blockstate);
+            signblockentity1.setLevel(this.level);
+            minecraft.setScreen(new GravestoneScreen((GravestoneBlockEntity) blockentity,  false));
+            info.cancel();
+        }
+    }
+
+
+    @Inject(method = "handleBlockEntityData", at = @At(value = "HEAD"), cancellable = true)
+    public void handleBlockEntityData(ClientboundBlockEntityDataPacket p_104976_, CallbackInfo info) {
+      Minecraft minecraft = Minecraft.getInstance();
+      PacketUtils.ensureRunningOnSameThread(p_104976_, (ClientGamePacketListener) this, minecraft.packetProcessor());
+      BlockPos blockpos = p_104976_.getPos();
+      BlockEntity blockEntity = this.level.getBlockEntity(blockpos);
+        if (blockEntity instanceof GravestoneBlockEntity) {
+            CompoundTag tag = p_104976_.getTag();
+            if (tag != null) {
+                blockEntity.loadWithComponents(TagValueInput.create(ProblemReporter.DISCARDING, this.level.registryAccess(), tag));
+            }
+            info.cancel();
+        }
+   }
+
+
+
+}

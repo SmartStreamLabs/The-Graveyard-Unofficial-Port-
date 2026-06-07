@@ -1,0 +1,16 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "   ",
+                    "#Y#",
+                    "###"
+                ],
+    "key":  {
+                "#":  "graveyard:dark_iron_ingot",
+                "Y":  "#minecraft:logs"
+            },
+    "result":  {
+                   "count":  1,
+                   "id":  "graveyard:fire_brazier"
+               }
+}

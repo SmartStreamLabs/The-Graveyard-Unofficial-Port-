@@ -1,0 +1,2 @@
+/locate structure graveyard:crypt
+/tp @s -384 ~ -368

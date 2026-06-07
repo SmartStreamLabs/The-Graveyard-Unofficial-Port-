@@ -1,0 +1,10 @@
+{
+  "required": false,
+  "package": "com.finallion.graveyard.fabric.mixin",
+  "mixins": [],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8"
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#c:is_dense_vegetation/overworld",
+    "minecraft:forest"
+  ]
+}

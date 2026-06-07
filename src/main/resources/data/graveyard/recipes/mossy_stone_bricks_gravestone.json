@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " # ",
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  "minecraft:mossy_stone_bricks"
+            },
+    "result":  "graveyard:mossy_stone_bricks_gravestone"
+}
